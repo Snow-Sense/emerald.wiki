@@ -1,2 +1,2 @@
 Welcome to the emerald wiki!
-![Mountain Logo](http://imgur.com/a/PIJqT)
+<blockquote class="imgur-embed-pub" lang="en" data-id="a/PIJqT"><a href="//imgur.com/PIJqT"></a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
